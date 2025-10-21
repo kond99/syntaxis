@@ -8,7 +8,7 @@ public class Strings {
         System.out.println("Hello"+" "+"Bob");
 
         int myInt1 = 10;
-        System.out.println("My number is "+ myInt1);
+        System.out.println("My number is "+ myInt1); //
 
         String str1 = "Java";
         String str2 = new String(); // пустая строка
@@ -21,7 +21,7 @@ public class Strings {
         System.out.println(str4); // come
 
         String str5 = "Java1";
-        System.out.println(str5.length());
+        System.out.println(str5.length());//
 
         String str6 = new String(new char[] {'h', 'e', 'l', 'l', 'o'});
         char[] helloArray = str6.toCharArray();
